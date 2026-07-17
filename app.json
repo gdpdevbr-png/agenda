@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Agenda de Compromissos",
+    "slug": "agenda-de-compromissos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F5F1E8",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.agendacompromissos.app"
+    },
+    "android": {
+      "package": "com.agendacompromissos.app",
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "backgroundColor": "#1B3A6B",
+        "foregroundImage": "./assets/logo.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "plugins": [
+      [
+        "expo-sqlite",
+        {
+          "enableFTS": false
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/logo.png",
+          "color": "#1B3A6B"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8f37ac41-0dbf-41b3-b6fa-7a28fad7a9a7"
+      }
+    }
+  }
+}
